@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AHT Hack Team</title>
+    <style>
+        /* Minimal CSS - Sadece gerekli stiller */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: #0a0a0a;
+            color: #0f0;
+            font-family: 'Courier New', monospace;
+            line-height: 1.4;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 15px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #0a5;
+            margin-bottom: 20px;
+        }
+        
+        .logo {
+            font-size: 2.2rem;
+            color: #0f0;
+            text-shadow: 0 0 5px #0f0;
+            margin-bottom: 5px;
+            letter-spacing: 2px;
+        }
+        
+        .tagline {
+            color: #0a5;
+            font-size: 0.9rem;
+        }
+        
+        .section {
+            background: rgba(0, 20, 0, 0.3);
+            border: 1px solid #0a5;
+            padding: 20px;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        
+        .section-title {
+            color: #0f0;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            border-bottom: 1px solid #0a5;
+            padding-bottom: 5px;
+        }
+        
+        .content {
+            color: #afa;
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+        
+        .highlight {
+            color: #0f0;
+            font-weight: bold;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 10px;
+            margin-top: 15px;
+        }
+        
+        .member {
+            background: rgba(0, 30, 0, 0.5);
+            border: 1px solid #0a5;
+            padding: 10px;
+            text-align: center;
+            transition: all 0.2s;
+            cursor: pointer;
+            text-decoration: none;
+            color: #0f0;
+            display: block;
+        }
+        
+        .member:hover {
+            background: rgba(0, 50, 0, 0.7);
+            border-color: #0f0;
+        }
+        
+        .founder {
+            text-align: center;
+            margin: 15px 0;
+            font-size: 1.1rem;
+        }
+        
+        .contact-info {
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        .phone {
+            font-size: 1.1rem;
+            margin: 10px 0;
+            color: #afa;
+        }
+        
+        .telegram-btn {
+            display: inline-block;
+            background: rgba(0, 40, 0, 0.7);
+            border: 1px solid #0a5;
+            color: #0f0;
+            padding: 10px 20px;
+            text-decoration: none;
+            margin-top: 10px;
+            transition: all 0.2s;
+        }
+        
+        .telegram-btn:hover {
+            background: rgba(0, 60, 0, 0.9);
+            border-color: #0f0;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 15px 0;
+            color: #0a5;
+            font-size: 0.8rem;
+            border-top: 1px solid #0a5;
+            margin-top: 20px;
+        }
+        
+        /* Matrix efekti - Çok hafif */
+        .matrix-line {
+            position: fixed;
+            top: -50px;
+            color: rgba(0, 255, 0, 0.1);
+            font-size: 14px;
+            z-index: -1;
+            pointer-events: none;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .logo {
+                font-size: 1.8rem;
+            }
+            
+            .team-grid {
+                grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            }
+            
+            .section {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Matrix efektleri için sadece birkaç element -->
+    <div class="matrix-line" id="line1"></div>
+    <div class="matrix-line" id="line2"></div>
+    <div class="matrix-line" id="line3"></div>
+    
+    <div class="container">
+        <header>
+            <h1 class="logo">AHT HACK TEAM</h1>
+            <p class="tagline">Gölge gibi - İz bırakmayan - Sistemlere sızan</p>
+        </header>
+        
+        <div class="section">
+            <h2 class="section-title">AHT HACK TEAM KİMDİR?</h2>
+            <p class="content">
+                <span class="highlight">AHT HACK TEAM</span> kendini bilgisayarlara ve sistemlere adamış bir hack grubudur.
+            </p>
+            <p class="content">
+                Bizleri gölge gibi düşünün. İstemediğiniz zamanda bilgisayarınızda oluruz. 
+                Gölge gibiydir, iz bırakmayan, sistemlere sızan, hesap alan, sessiz kalan.
+            </p>
+            <p class="content">
+                Evet biz <span class="highlight">AHT HACK TEAM</span>. 
+                Kural yok, merhamet yok, sadece sonuç.
+            </p>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">KURUCU VE TAKIM ÜYELERİ</h2>
+            <div class="founder">
+                Kurucu: <a href="https://t.me/MERT1396" target="_blank" class="highlight">@MERT1396</a>
+            </div>
+            
+            <div class="team-grid">
+                <a href="https://t.me/Scorpion292439" target="_blank" class="member">@Scorpion292439</a>
+                <a href="https://t.me/YIKIM44" target="_blank" class="member">@YIKIM44</a>
+                <a href="https://t.me/Weoxsr" target="_blank" class="member">@Weoxsr</a>
+                <a href="https://t.me/Gazapli" target="_blank" class="member">@Gazapli</a>
+                <a href="https://t.me/Atlaspy" target="_blank" class="member">@Atlaspy</a>
+                <a href="https://t.me/ZytrenixPY" target="_blank" class="member">@ZytrenixPY</a>
+                <a href="https://t.me/zeevn42" target="_blank" class="member">@zeevn42</a>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2 class="section-title">İLETİŞİM</h2>
+            <div class="contact-info">
+                <div class="phone">+212 631-329296</div>
+                <a href="https://t.me/+kaoS7bQejEIyY2Vh" target="_blank" class="telegram-btn">
+                    Telegram Kanalımız
+                </a>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2023 AHT Hack Team | Gölgeler asla kaybolmaz</p>
+        </footer>
+    </div>
+
+    <script>
+        // Hafif matrix efekti - Çok düşük CPU kullanımı
+        function createMatrixEffect() {
+            const chars = "01";
+            const lines = ['line1', 'line2', 'line3'];
+            
+            lines.forEach((lineId, index) => {
+                const line = document.getElementById(lineId);
+                let left = 20 + (index * 33); // Sabit pozisyon
+                line.style.left = left + '%';
+                
+                // Rastgele hız
+                const speed = 1 + Math.random() * 2;
+                line.style.animation = `fall${index} ${speed}s linear infinite`;
+                
+                // Karakter oluştur
+                let text = '';
+                for (let i = 0; i < 15; i++) {
+                    text += chars[Math.floor(Math.random() * chars.length)] + '<br>';
+                }
+                line.innerHTML = text;
+            });
+            
+            // Sadece 3 animasyon tanımla
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes fall0 {
+                    to { transform: translateY(100vh); }
+                }
+                @keyframes fall1 {
+                    to { transform: translateY(100vh); }
+                }
+                @keyframes fall2 {
+                    to { transform: translateY(100vh); }
+                }
+            `;
+            document.head.appendChild(style);
+        }
+        
+        // Sayfa yüklendiğinde çalıştır
+        document.addEventListener('DOMContentLoaded', function() {
+            createMatrixEffect();
+            
+            // Telegram linkleri için basit kontrol
+            document.querySelectorAll('.member, .telegram-btn').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    // Link normal çalışacak, sadece log
+                    console.log('Telegram linkine gidiliyor:', this.href);
+                });
+            });
+            
+            // Basit logo efekti
+            const logo = document.querySelector('.logo');
+            let glow = false;
+            setInterval(() => {
+                glow = !glow;
+                logo.style.textShadow = glow ? 
+                    '0 0 10px #0f0' : 
+                    '0 0 5px #0f0';
+            }, 2000);
+        });
+        
+        // Scroll performansı için
+        let lastScroll = 0;
+        window.addEventListener('scroll', function() {
+            const now = Date.now();
+            if (now - lastScroll > 50) { // 50ms'de bir kontrol
+                // Hafif matrix güncellemesi
+                const lines = document.querySelectorAll('.matrix-line');
+                lines.forEach(line => {
+                    line.style.opacity = 0.05 + (window.scrollY * 0.0001);
+                });
+                lastScroll = now;
+            }
+        }, { passive: true }); // Passive listener daha iyi performans
+    </script>
+</body>
+</html>
